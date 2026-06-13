@@ -20,3 +20,6 @@ Front-end: TypeScript, React
 - Set Up the Frontend - React + TypeScript
 - src/App.tsx Front-end code
 - run front-end terminal
+
+## Facelift
+Working app, make it my own
