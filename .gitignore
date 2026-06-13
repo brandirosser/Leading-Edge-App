@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+dist/
+.env
+
+# .NET build files
+bin/
+obj/
+*.db
+*.db-journal
+
+# Operating system files
+.DS_Store
+Thumbs.db
